@@ -60,5 +60,9 @@
     },
     "imports": {
         "#lib/*": "./src/lib/*"
+    },
+    "overrides": {
+        "postcss-selector-parser": "^6.1.5",
+        "tar": "^8.1.12"
     }
 }

@@ -300,15 +300,19 @@
                             onclick={() => {
                                 exportMenuOpen = false;
                                 csvModalOpen = true;
-                            }}>Download spreadsheet (CSV)</DropdownItem
+                            }}
                         >
+                            Download spreadsheet (CSV)
+                        </DropdownItem>
                         <DropdownItem
                             class="text-gray-700 dark:text-gray-100"
                             onclick={() => {
                                 exportMenuOpen = false;
                                 icsModalOpen = true;
-                            }}>Add to calendar (ICS)</DropdownItem
+                            }}
                         >
+                            Add to calendar (ICS)
+                        </DropdownItem>
                     </Dropdown>
                     <Button
                         onclick={handlePrint}
@@ -353,9 +357,12 @@
                     <!-- Settings -->
                     <div class="flex flex-wrap items-center gap-3 w-full sm:w-auto">
                         <div class="flex items-center gap-2">
-                            <Label for="start-year" class="text-sm text-gray-700 dark:text-gray-300"
-                                >Start year</Label
+                            <Label
+                                for="start-year"
+                                class="text-sm text-gray-700 dark:text-gray-300"
                             >
+                                Start year
+                            </Label>
                             <Select
                                 id="start-year"
                                 bind:value={startYearSelect}
@@ -374,8 +381,10 @@
                         <div class="flex items-center gap-2">
                             <Label
                                 for="number-of-years"
-                                class="text-sm text-gray-700 dark:text-gray-300">Duration</Label
+                                class="text-sm text-gray-700 dark:text-gray-300"
                             >
+                                Duration
+                            </Label>
                             <Select
                                 id="number-of-years"
                                 bind:value={numberOfYearsInput}

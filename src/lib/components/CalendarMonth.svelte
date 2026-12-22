@@ -443,8 +443,10 @@
                                 font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"
                                 font-weight="bold"
                                 font-size="13"
-                                fill="currentColor">£</text
+                                fill="currentColor"
                             >
+                                £
+                            </text>
                         </svg>
                     {/if}
                     {#if additionalHoliday && !payment && flagSvg}

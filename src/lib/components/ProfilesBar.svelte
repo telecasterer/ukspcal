@@ -84,9 +84,9 @@
 {#if savedProfiles.length > 0 || (ni.trim() && dob)}
     <div class="pb-4 mb-4 border-b border-gray-200 dark:border-gray-700">
         <div class="flex flex-wrap gap-2 items-center">
-            <span class="text-xs font-medium text-gray-500 uppercase tracking-wide mr-2"
-                >Profiles:</span
-            >
+            <span class="text-xs font-medium text-gray-500 uppercase tracking-wide mr-2">
+                Profiles:
+            </span>
             {#each savedProfiles as p}
                 <div class="inline-flex rounded-lg shadow-xs">
                     <button

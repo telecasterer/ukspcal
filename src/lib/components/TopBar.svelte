@@ -33,12 +33,12 @@
                 <p
                     class="text-xs min-[390px]:text-sm text-amber-800 dark:text-amber-200 leading-snug"
                 >
-                    <span class="sm:hidden"
-                        >Tip: works best in Safari/Chrome/Edge (use “Open in browser”).</span
-                    >
-                    <span class="hidden sm:inline"
-                        >Tip: this app works best in Safari/Chrome/Edge (use “Open in browser”).</span
-                    >
+                    <span class="sm:hidden">
+                        Tip: works best in Safari/Chrome/Edge (use “Open in browser”).
+                    </span>
+                    <span class="hidden sm:inline">
+                        Tip: this app works best in Safari/Chrome/Edge (use “Open in browser”).
+                    </span>
                 </p>
             </div>
         </div>
@@ -50,13 +50,16 @@
                 <!-- Wraps onto two lines rather than being cut off on the narrowest phones. -->
                 <span
                     class="text-base leading-tight font-bold text-blue-700 dark:text-blue-300 md:hidden"
-                    >{shortTitle}</span
                 >
+                    {shortTitle}
+                </span>
             {/if}
             <span
                 class="text-base leading-tight min-[390px]:text-lg sm:text-xl font-bold text-blue-700 dark:text-blue-300"
-                class:topbar-full-title={!!shortTitle}>{title}</span
+                class:topbar-full-title={!!shortTitle}
             >
+                {title}
+            </span>
         </div>
         {#if actions}
             <div

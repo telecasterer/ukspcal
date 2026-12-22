@@ -152,9 +152,9 @@
             </p>
         </div>
         <div>
-            <Button color="light" onclick={() => (reminderDialogOpen = true)}
-                >Reminder settings</Button
-            >
+            <Button color="light" onclick={() => (reminderDialogOpen = true)}>
+                Reminder settings
+            </Button>
             {#if reminderSettings.alarmEnabled}
                 <span class="ml-2 text-xs min-[390px]:text-sm text-green-600 dark:text-green-400">
                     Reminder: {reminderSettings.daysBefore} day(s) before

@@ -176,9 +176,9 @@
                 role="alert"
                 class="mb-3 rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-xs min-[390px]:text-sm text-amber-900 dark:border-amber-700 dark:bg-amber-900/20 dark:text-amber-100"
             >
-                This calculator assumes your State Pension age is on or after <strong
-                    >6 April 2016</strong
-                >. Your SPA appears to be earlier, so results may be inaccurate.
+                This calculator assumes your State Pension age is on or after <strong>
+                    6 April 2016
+                </strong>. Your SPA appears to be earlier, so results may be inaccurate.
             </div>
         {/if}
         <div class="flex items-center justify-between">

@@ -361,8 +361,9 @@
             </p>
             <div class="flex gap-2 justify-end mt-4">
                 <Button color="light" onclick={handleRestoreDefaultsCancel}>Cancel</Button>
-                <Button color="blue" onclick={handleRestoreDefaultsConfirm}>Restore defaults</Button
-                >
+                <Button color="blue" onclick={handleRestoreDefaultsConfirm}>
+                    Restore defaults
+                </Button>
             </div>
         </div>
     </Modal>

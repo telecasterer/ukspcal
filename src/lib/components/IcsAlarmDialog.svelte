@@ -45,9 +45,9 @@
             </p>
         </div>
         <div class="flex gap-2 items-center">
-            <Label for="days-before" class="text-sm text-gray-700 dark:text-gray-200"
-                >Days before event</Label
-            >
+            <Label for="days-before" class="text-sm text-gray-700 dark:text-gray-200">
+                Days before event
+            </Label>
             <Input
                 id="days-before"
                 type="number"
